@@ -51,7 +51,7 @@ class AIPC_Frontend {
 	}
 
 	public static function output_current() {
-		echo self::render( get_the_ID() ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- escaped in render().
+		echo wp_kses( self::render( get_the_ID() ), self::allowed_html() );
 	}
 
 	public static function add_tab( $tabs ) {
@@ -172,7 +172,7 @@ class AIPC_Frontend {
 							title="<?php echo esc_attr( $provider['label'] ); ?>"
 							aria-label="<?php echo esc_attr( $aria ); ?>"
 							data-aipc-provider="<?php echo esc_attr( $provider['id'] ); ?>">
-							<span class="aipc-icon"><?php echo self::kses_svg( AIPC_Providers::icon( $provider ) ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?></span>
+							<span class="aipc-icon"><?php echo wp_kses( AIPC_Providers::icon( $provider ), AIPC_Providers::allowed_svg() ); ?></span>
 							<?php if ( $with_labels ) : ?>
 								<span class="aipc-label"><?php echo esc_html( $provider['label'] ); ?></span>
 							<?php endif; ?>
@@ -182,49 +182,16 @@ class AIPC_Frontend {
 			</ul>
 		</div>
 		<?php
-		return (string) apply_filters( 'aipc_box_html', ob_get_clean(), $post_id, $prompt );
+		// The filtered markup is sanitized again here, so a filter cannot inject unsafe HTML.
+		return wp_kses( (string) apply_filters( 'aipc_box_html', ob_get_clean(), $post_id, $prompt ), self::allowed_html() );
 	}
 
-	private static function kses_svg( $svg ) {
-		static $allowed = null;
-		if ( null === $allowed ) {
-			$common  = array(
-				'fill'            => true,
-				'stroke'          => true,
-				'stroke-width'    => true,
-				'stroke-linecap'  => true,
-				'stroke-linejoin' => true,
-				'transform'       => true,
-				'opacity'         => true,
-				'fill-rule'       => true,
-				'clip-rule'       => true,
-			);
-			$allowed = array(
-				'svg'    => array(
-					'viewbox'     => true,
-					'xmlns'       => true,
-					'aria-hidden' => true,
-					'focusable'   => true,
-					'width'       => true,
-					'height'      => true,
-					'fill'        => true,
-				),
-				'path'   => $common + array( 'd' => true ),
-				'circle' => $common + array(
-					'cx' => true,
-					'cy' => true,
-					'r'  => true,
-				),
-				'rect'   => $common + array(
-					'x'      => true,
-					'y'      => true,
-					'width'  => true,
-					'height' => true,
-					'rx'     => true,
-				),
-				'g'      => $common,
-			);
-		}
-		return wp_kses( $svg, $allowed );
+	/**
+	 * Tags and attributes allowed in the rendered box: post HTML plus the inline SVG icons.
+	 *
+	 * @return array
+	 */
+	private static function allowed_html() {
+		return array_merge( wp_kses_allowed_html( 'post' ), AIPC_Providers::allowed_svg() );
 	}
 }

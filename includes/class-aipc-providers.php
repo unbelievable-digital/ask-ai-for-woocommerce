@@ -118,7 +118,53 @@ class AIPC_Providers {
 	}
 
 	/**
-	 * Inline SVG icon for a provider.
+	 * Tags and attributes allowed in a provider icon, for wp_kses().
+	 * Icons can come from the `aipc_providers` filter, so they are sanitized on output.
+	 *
+	 * @return array
+	 */
+	public static function allowed_svg() {
+		$common = array(
+			'fill'            => true,
+			'stroke'          => true,
+			'stroke-width'    => true,
+			'stroke-linecap'  => true,
+			'stroke-linejoin' => true,
+			'transform'       => true,
+			'opacity'         => true,
+			'fill-rule'       => true,
+			'clip-rule'       => true,
+		);
+
+		return array(
+			'svg'    => array(
+				'viewbox'     => true,
+				'xmlns'       => true,
+				'aria-hidden' => true,
+				'focusable'   => true,
+				'width'       => true,
+				'height'      => true,
+				'fill'        => true,
+			),
+			'path'   => $common + array( 'd' => true ),
+			'circle' => $common + array(
+				'cx' => true,
+				'cy' => true,
+				'r'  => true,
+			),
+			'rect'   => $common + array(
+				'x'      => true,
+				'y'      => true,
+				'width'  => true,
+				'height' => true,
+				'rx'     => true,
+			),
+			'g'      => $common,
+		);
+	}
+
+	/**
+	 * Inline SVG icon for a provider. Raw markup: pass it through wp_kses() with allowed_svg() when printing.
 	 *
 	 * @param array $provider Provider definition.
 	 * @return string

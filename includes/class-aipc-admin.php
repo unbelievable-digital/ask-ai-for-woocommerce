@@ -282,7 +282,7 @@ class AIPC_Admin {
 								?>
 								<tr>
 									<td><input type="checkbox" name="<?php echo esc_attr( $name ); ?>[enabled]" value="1" <?php checked( ! empty( $p['enabled'] ) ); ?>></td>
-									<td class="aipc-provider-icon"><span class="aipc-admin-icon"><?php echo AIPC_Providers::icon( $p ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- static SVG. ?></span></td>
+									<td class="aipc-provider-icon"><span class="aipc-admin-icon"><?php echo wp_kses( AIPC_Providers::icon( $p ), AIPC_Providers::allowed_svg() ); ?></span></td>
 									<td><input type="text" name="<?php echo esc_attr( $name ); ?>[label]" value="<?php echo esc_attr( isset( $saved['label'] ) ? $saved['label'] : '' ); ?>" placeholder="<?php echo esc_attr( $defaults[ $id ]['label'] ); ?>"></td>
 									<td><input type="text" class="large-text code" name="<?php echo esc_attr( $name ); ?>[url]" value="<?php echo esc_attr( isset( $saved['url'] ) ? $saved['url'] : '' ); ?>" placeholder="<?php echo esc_attr( $defaults[ $id ]['url'] ); ?>"></td>
 									<td><input type="number" class="small-text" name="<?php echo esc_attr( $name ); ?>[order]" value="<?php echo esc_attr( (int) $p['order'] ); ?>"></td>
