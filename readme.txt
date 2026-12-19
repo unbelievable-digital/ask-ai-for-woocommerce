@@ -4,7 +4,7 @@ Tags: ai, chatgpt, woocommerce, product, claude
 Requires at least: 6.5
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.0.0
+Stable tag: 1.0.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -145,6 +145,9 @@ The optional click tracking only pushes an `aipc_click` event to a Google Tag Ma
 4. The Ask AI box on the product edit screen: shows which template the product uses, with an optional custom prompt and heading.
 
 == Changelog ==
+
+= 1.0.1 =
+* New: Turkish (tr_TR) and Bulgarian (bg_BG) translations, including the default AI prompt. They are used until a language pack from translate.wordpress.org is installed.
 
 = 1.0.0 =
 * First release.

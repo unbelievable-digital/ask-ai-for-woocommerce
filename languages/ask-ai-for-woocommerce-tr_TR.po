@@ -1,0 +1,515 @@
+# Turkish translation for Ask AI for WooCommerce.
+# Copyright (C) 2026 Unbelievable Digital
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Ask AI for WooCommerce 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/ask-ai-for-woocommerce\n"
+"Last-Translator: Unbelievable Digital\n"
+"Language-Team: Turkish\n"
+"Language: tr_TR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"POT-Creation-Date: 2026-11-16T15:54:11+00:00\n"
+"PO-Revision-Date: 2026-12-19 16:25+0200\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: ask-ai-for-woocommerce\n"
+
+#. Plugin Name of the plugin
+#: ask-ai-for-woocommerce.php
+#: includes/class-aipc-admin.php:31
+#: includes/class-aipc-admin.php:184
+msgid "Ask AI for WooCommerce"
+msgstr "Ask AI for WooCommerce"
+
+#. Plugin URI of the plugin
+#: ask-ai-for-woocommerce.php
+msgid "https://github.com/unbelievable-digital/ask-ai-for-woocommerce"
+msgstr "https://github.com/unbelievable-digital/ask-ai-for-woocommerce"
+
+#. Description of the plugin
+#: ask-ai-for-woocommerce.php
+msgid "\"Is this product right for you?\" buttons that open ChatGPT, Claude, Google AI Mode, Grok or Perplexity with a ready-made prompt about the product. Prompts come from templates with product placeholders, with per-category and per-product overrides."
+msgstr "ChatGPT, Claude, Google AI Mode, Grok veya Perplexity'yi ürünle ilgili hazır bir istemle açan \"Bu ürün size uygun mu?\" düğmeleri. İstemler, ürün yer tutucuları içeren şablonlardan oluşturulur ve kategori ya da ürün bazında özelleştirilebilir."
+
+#. Author of the plugin
+#: ask-ai-for-woocommerce.php
+msgid "Unbelievable Digital"
+msgstr "Unbelievable Digital"
+
+#. Author URI of the plugin
+#: ask-ai-for-woocommerce.php
+msgid "https://github.com/unbelievable-digital"
+msgstr "https://github.com/unbelievable-digital"
+
+#: ask-ai-for-woocommerce.php:70
+msgid "Settings"
+msgstr "Ayarlar"
+
+#: includes/class-aipc-admin.php:32
+#: includes/class-aipc-frontend.php:63
+#: includes/class-aipc-product-admin.php:56
+#: includes/class-aipc-product-admin.php:268
+msgid "Ask AI"
+msgstr "Yapay Zekâya Sor"
+
+#: includes/class-aipc-admin.php:84
+msgid "Product not found or not allowed."
+msgstr "Ürün bulunamadı veya bu ürüne erişim izniniz yok."
+
+#: includes/class-aipc-admin.php:156
+#: includes/class-aipc-prompt.php:29
+msgid "Product ID"
+msgstr "Ürün kimliği"
+
+#: includes/class-aipc-admin.php:157
+msgid "latest"
+msgstr "en son"
+
+#: includes/class-aipc-admin.php:162
+msgid "Preview prompt"
+msgstr "İstemi önizle"
+
+#: includes/class-aipc-admin.php:191
+msgid "Display"
+msgstr "Görünüm"
+
+#: includes/class-aipc-admin.php:194
+msgid "Enable"
+msgstr "Etkinleştir"
+
+#: includes/class-aipc-admin.php:197
+msgid "Show the box on product pages automatically"
+msgstr "Kutuyu ürün sayfalarında otomatik olarak göster"
+
+#: includes/class-aipc-admin.php:201
+msgid "Position"
+msgstr "Konum"
+
+#. translators: %s: shortcode
+#: includes/class-aipc-admin.php:212
+#, php-format
+msgid "For Elementor, block themes or custom layouts use the shortcode %s anywhere on the product template."
+msgstr "Elementor, blok temalar veya özel düzenler için %s kısa kodunu ürün şablonunda istediğiniz yere ekleyin."
+
+#: includes/class-aipc-admin.php:220
+msgid "Buttons"
+msgstr "Düğmeler"
+
+#: includes/class-aipc-admin.php:222
+msgid "Icons only"
+msgstr "Yalnızca simgeler"
+
+#: includes/class-aipc-admin.php:223
+msgid "Icons with names"
+msgstr "Simgeler ve adlar"
+
+#: includes/class-aipc-admin.php:224
+msgid "Open in a new tab"
+msgstr "Yeni sekmede aç"
+
+#: includes/class-aipc-admin.php:228
+#: includes/class-aipc-product-admin.php:271
+msgid "Heading"
+msgstr "Başlık"
+
+#: includes/class-aipc-admin.php:232
+#: includes/class-aipc-product-admin.php:275
+msgid "Subheading"
+msgstr "Alt başlık"
+
+#: includes/class-aipc-admin.php:235
+msgid "Both can be overridden per category and per product, and may contain placeholders."
+msgstr "İkisi de kategori ve ürün bazında değiştirilebilir ve yer tutucu içerebilir."
+
+#: includes/class-aipc-admin.php:240
+msgid "Global prompt template"
+msgstr "Genel istem şablonu"
+
+#. translators: %s: example template line, e.g. "Brand: {brand}"
+#: includes/class-aipc-admin.php:245
+#, php-format
+msgid "Used for every product that has no category or product prompt. Placeholders are filled from the product. A line whose placeholders are all empty is removed automatically (e.g. %s for products without a brand)."
+msgstr "Kategori veya ürün istemi olmayan tüm ürünlerde kullanılır. Yer tutucular ürün bilgileriyle doldurulur. Tüm yer tutucuları boş kalan satır otomatik olarak kaldırılır (ör. markası olmayan ürünlerde %s)."
+
+#: includes/class-aipc-admin.php:254
+msgid "AI providers"
+msgstr "Yapay zekâ sağlayıcıları"
+
+#. translators: %s: the {prompt} placeholder
+#: includes/class-aipc-admin.php:259
+#, php-format
+msgid "%s in the URL is replaced with the encoded prompt. Change a URL only if a provider changes its link format; leave it empty to use the default."
+msgstr "URL'deki %s, kodlanmış istemle değiştirilir. Bir URL'yi yalnızca sağlayıcı bağlantı biçimini değiştirirse güncelleyin; varsayılanı kullanmak için boş bırakın."
+
+#: includes/class-aipc-admin.php:267
+msgid "On"
+msgstr "Açık"
+
+#: includes/class-aipc-admin.php:269
+msgid "Name"
+msgstr "Ad"
+
+#: includes/class-aipc-admin.php:270
+msgid "URL template"
+msgstr "URL şablonu"
+
+#: includes/class-aipc-admin.php:271
+msgid "Order"
+msgstr "Sıra"
+
+#: includes/class-aipc-admin.php:294
+msgid "Advanced"
+msgstr "Gelişmiş"
+
+#: includes/class-aipc-admin.php:297
+msgid "Max encoded prompt length"
+msgstr "Kodlanmış istemin azami uzunluğu"
+
+#: includes/class-aipc-admin.php:300
+msgid "Very long links can be rejected by AI sites. Non-Latin text (e.g. Cyrillic) takes ~6 characters per letter once encoded. Prompts above this limit are shortened at the end."
+msgstr "Çok uzun bağlantılar yapay zekâ siteleri tarafından reddedilebilir. Latin olmayan metinler (ör. Kiril) kodlandığında harf başına ~6 karakter tutar. Bu sınırı aşan istemler sonundan kısaltılır."
+
+#: includes/class-aipc-admin.php:310
+msgid "Prompt priority"
+msgstr "İstem önceliği"
+
+#: includes/class-aipc-admin.php:312
+msgid "Custom prompt on the product"
+msgstr "Üründeki özel istem"
+
+#: includes/class-aipc-admin.php:313
+msgid "Template on the product category (inherited by sub-categories; the Yoast / Rank Math primary category wins)"
+msgstr "Ürün kategorisindeki şablon (alt kategoriler devralır; Yoast / Rank Math birincil kategorisi önceliklidir)"
+
+#: includes/class-aipc-admin.php:314
+msgid "Global template on this page"
+msgstr "Bu sayfadaki genel şablon"
+
+#: includes/class-aipc-admin.php:318
+msgid "Large catalogs"
+msgstr "Büyük kataloglar"
+
+#: includes/class-aipc-admin.php:320
+msgid "Write one template per category (Products → Categories) instead of per product."
+msgstr "Her ürün için ayrı şablon yerine her kategori için bir şablon yazın (Ürünler → Kategoriler)."
+
+#. translators: 1: {attributes} placeholder, 2: {attr:…} placeholder
+#: includes/class-aipc-admin.php:325
+#, php-format
+msgid "Use %1$s or %2$s so specs are filled in automatically."
+msgstr "Teknik özelliklerin otomatik doldurulması için %1$s veya %2$s kullanın."
+
+#: includes/class-aipc-admin.php:331
+msgid "Bulk actions in the products list: hide/show the box or reset custom prompts."
+msgstr "Ürün listesindeki toplu işlemler: kutuyu gizleyin/gösterin veya özel istemleri sıfırlayın."
+
+#. translators: 1: CSV column name, 2: CSV column name
+#: includes/class-aipc-admin.php:336
+#, php-format
+msgid "CSV import/export: use the columns %1$s and %2$s."
+msgstr "CSV içe/dışa aktarma: %1$s ve %2$s sütunlarını kullanın."
+
+#. translators: %s: list of WP-CLI commands
+#: includes/class-aipc-admin.php:346
+#, php-format
+msgid "WP-CLI: %s"
+msgstr "WP-CLI: %s"
+
+#. translators: 1: AI provider name, 2: product name
+#: includes/class-aipc-frontend.php:162
+#, php-format
+msgid "Ask %1$s about %2$s (opens in a new tab)"
+msgstr "%2$s hakkında %1$s ile konuşun (yeni sekmede açılır)"
+
+#. translators: 1: AI provider name, 2: product name
+#: includes/class-aipc-frontend.php:164
+#, php-format
+msgid "Ask %1$s about %2$s"
+msgstr "%2$s hakkında %1$s ile konuşun"
+
+#. translators: %s: product category name
+#: includes/class-aipc-product-admin.php:74
+#, php-format
+msgid "Using the prompt template of the category %s. Write a custom prompt below only if this product needs something different."
+msgstr "%s kategorisinin istem şablonu kullanılıyor. Aşağıya yalnızca bu ürün farklı bir şey gerektiriyorsa özel istem yazın."
+
+#. translators: %s: product category name
+#: includes/class-aipc-product-admin.php:76
+#, php-format
+msgid "Start from the template of the category %s"
+msgstr "%s kategorisinin şablonundan başla"
+
+#: includes/class-aipc-product-admin.php:79
+msgid "Using the global prompt template. Write a custom prompt below only if this product needs something different."
+msgstr "Genel istem şablonu kullanılıyor. Aşağıya yalnızca bu ürün farklı bir şey gerektiriyorsa özel istem yazın."
+
+#: includes/class-aipc-product-admin.php:80
+#: includes/class-aipc-product-admin.php:283
+msgid "Start from the global template"
+msgstr "Genel şablondan başla"
+
+#: includes/class-aipc-product-admin.php:86
+msgid "Hide the AI box for this product"
+msgstr "Bu üründe yapay zekâ kutusunu gizle"
+
+#: includes/class-aipc-product-admin.php:92
+msgid "Using the custom prompt below."
+msgstr "Aşağıdaki özel istem kullanılıyor."
+
+#: includes/class-aipc-product-admin.php:99
+msgid "Custom prompt (optional)"
+msgstr "Özel istem (isteğe bağlı)"
+
+#: includes/class-aipc-product-admin.php:100
+msgid "Leave empty to use the category or global template"
+msgstr "Kategori veya genel şablonu kullanmak için boş bırakın"
+
+#: includes/class-aipc-product-admin.php:110
+msgid "Heading override"
+msgstr "Özel başlık"
+
+#: includes/class-aipc-product-admin.php:114
+msgid "Subheading override"
+msgstr "Özel alt başlık"
+
+#: includes/class-aipc-product-admin.php:169
+msgid "AI prompt"
+msgstr "Yapay zekâ istemi"
+
+#: includes/class-aipc-product-admin.php:178
+msgid "Hidden"
+msgstr "Gizli"
+
+#: includes/class-aipc-product-admin.php:184
+msgid "Custom"
+msgstr "Özel"
+
+#: includes/class-aipc-product-admin.php:190
+msgid "Global"
+msgstr "Genel"
+
+#: includes/class-aipc-product-admin.php:195
+msgid "Ask AI: hide box"
+msgstr "Yapay Zekâya Sor: kutuyu gizle"
+
+#: includes/class-aipc-product-admin.php:196
+msgid "Ask AI: show box"
+msgstr "Yapay Zekâya Sor: kutuyu göster"
+
+#: includes/class-aipc-product-admin.php:197
+msgid "Ask AI: remove custom prompt"
+msgstr "Yapay Zekâya Sor: özel istemi kaldır"
+
+#. translators: %s: number of products
+#: includes/class-aipc-product-admin.php:232
+#, php-format
+msgid "Ask AI: %s product updated."
+msgid_plural "Ask AI: %s products updated."
+msgstr[0] "Yapay Zekâya Sor: %s ürün güncellendi."
+msgstr[1] "Yapay Zekâya Sor: %s ürün güncellendi."
+
+#: includes/class-aipc-product-admin.php:246
+msgid "Ask AI heading"
+msgstr "Yapay Zekâya Sor başlığı"
+
+#: includes/class-aipc-product-admin.php:250
+msgid "Ask AI subheading"
+msgstr "Yapay Zekâya Sor alt başlığı"
+
+#: includes/class-aipc-product-admin.php:254
+msgid "Ask AI prompt template"
+msgstr "Yapay Zekâya Sor istem şablonu"
+
+#: includes/class-aipc-product-admin.php:257
+#: includes/class-aipc-product-admin.php:286
+msgid "Applies to all products in this category and its sub-categories. Empty = inherit from the parent category or the global template."
+msgstr "Bu kategorideki ve alt kategorilerindeki tüm ürünlere uygulanır. Boş bırakılırsa üst kategoriden veya genel şablondan devralınır."
+
+#: includes/class-aipc-product-admin.php:279
+msgid "Prompt template"
+msgstr "İstem şablonu"
+
+#: includes/class-aipc-prompt.php:27
+msgid "Product name"
+msgstr "Ürün adı"
+
+#: includes/class-aipc-prompt.php:28
+msgid "Product page URL"
+msgstr "Ürün sayfası URL'si"
+
+#: includes/class-aipc-prompt.php:30
+msgid "SKU"
+msgstr "Stok kodu (SKU)"
+
+#: includes/class-aipc-prompt.php:31
+msgid "Current price incl. currency (range for variable products)"
+msgstr "Para birimiyle güncel fiyat (değişken ürünlerde fiyat aralığı)"
+
+#: includes/class-aipc-prompt.php:32
+msgid "Regular price (only when on sale)"
+msgstr "Normal fiyat (yalnızca indirimdeyken)"
+
+#: includes/class-aipc-prompt.php:33
+msgid "Stock status"
+msgstr "Stok durumu"
+
+#: includes/class-aipc-prompt.php:34
+msgid "Short description (plain text, shortened)"
+msgstr "Kısa açıklama (düz metin, kısaltılmış)"
+
+#: includes/class-aipc-prompt.php:35
+msgid "Description (plain text, shortened)"
+msgstr "Açıklama (düz metin, kısaltılmış)"
+
+#: includes/class-aipc-prompt.php:36
+msgid "Primary category"
+msgstr "Birincil kategori"
+
+#: includes/class-aipc-prompt.php:37
+msgid "All categories"
+msgstr "Tüm kategoriler"
+
+#: includes/class-aipc-prompt.php:38
+msgid "Brand"
+msgstr "Marka"
+
+#: includes/class-aipc-prompt.php:39
+msgid "Tags"
+msgstr "Etiketler"
+
+#: includes/class-aipc-prompt.php:40
+msgid "All visible attributes, one \"Name: value\" per line"
+msgstr "Tüm görünür nitelikler, her satırda bir \"Ad: değer\""
+
+#: includes/class-aipc-prompt.php:41
+msgid "Weight"
+msgstr "Ağırlık"
+
+#: includes/class-aipc-prompt.php:42
+msgid "Dimensions"
+msgstr "Boyutlar"
+
+#: includes/class-aipc-prompt.php:43
+msgid "Store name"
+msgstr "Mağaza adı"
+
+#: includes/class-aipc-prompt.php:44
+msgid "Store URL"
+msgstr "Mağaza URL'si"
+
+#: includes/class-aipc-prompt.php:45
+msgid "Store language, e.g. \"Bulgarian\""
+msgstr "Mağaza dili, ör. \"Türkçe\""
+
+#: includes/class-aipc-prompt.php:46
+msgid "A single attribute by slug"
+msgstr "Kısa adına (slug) göre tek bir nitelik"
+
+#: includes/class-aipc-prompt.php:47
+msgid "Any custom field / ACF field"
+msgstr "Herhangi bir özel alan / ACF alanı"
+
+#: includes/class-aipc-prompt.php:48
+msgid "Terms of any taxonomy"
+msgstr "Herhangi bir sınıflandırmanın terimleri"
+
+#. translators: Default AI prompt template. Translate the sentences, but keep every {placeholder} exactly as it is (e.g. {product_name}, {product_url}, {attributes}). Keep one "Label: {placeholder}" per line.
+#: includes/class-aipc-settings.php:30
+msgid ""
+"I'm looking at {product_name} on {site_name}: {product_url}\n"
+"Help me decide whether this product is right for my needs. Explain what it is best suited for, its strengths and its limitations. If it does not fit my needs, suggest up to two better alternatives from {site_name}. Do not recommend products from other stores unless I explicitly ask.\n"
+"\n"
+"Important: do not invent specifications, prices or availability. Use the information from the product page above. If you cannot open it or something is missing, say so clearly.\n"
+"\n"
+"PRODUCT DETAILS\n"
+"Product: {product_name}\n"
+"SKU: {sku}\n"
+"Brand: {brand}\n"
+"Category: {category}\n"
+"Price: {price}\n"
+"{attributes}\n"
+"Product page: {product_url}\n"
+"\n"
+"Please answer in {language}."
+msgstr ""
+"{site_name} sitesinde {product_name} ürününe bakıyorum: {product_url}\n"
+"Bu ürünün ihtiyaçlarıma uygun olup olmadığına karar vermeme yardım et. En çok hangi kullanım için uygun olduğunu, güçlü yönlerini ve sınırlamalarını açıkla. İhtiyaçlarıma uymuyorsa {site_name} mağazasından en fazla iki daha iyi alternatif öner. Ben açıkça istemedikçe başka mağazalardan ürün önerme.\n"
+"\n"
+"Önemli: Teknik özellik, fiyat veya stok bilgisi uydurma. Yukarıdaki ürün sayfasındaki bilgileri kullan. Sayfayı açamıyorsan ya da bir bilgi eksikse bunu açıkça belirt.\n"
+"\n"
+"ÜRÜN BİLGİLERİ\n"
+"Ürün: {product_name}\n"
+"Stok kodu (SKU): {sku}\n"
+"Marka: {brand}\n"
+"Kategori: {category}\n"
+"Fiyat: {price}\n"
+"{attributes}\n"
+"Ürün sayfası: {product_url}\n"
+"\n"
+"Lütfen {language} yanıt ver."
+
+#: includes/class-aipc-settings.php:54
+msgid "Is this product right for you?"
+msgstr "Bu ürün size uygun mu?"
+
+#: includes/class-aipc-settings.php:55
+msgid "Ask AI about the strengths and limitations of this model."
+msgstr "Bu modelin güçlü ve zayıf yönlerini yapay zekâya sorun."
+
+#: includes/class-aipc-settings.php:83
+msgid "Product summary – after the Add to cart button"
+msgstr "Ürün özeti – Sepete ekle düğmesinden sonra"
+
+#: includes/class-aipc-settings.php:84
+msgid "Product summary – at the end"
+msgstr "Ürün özeti – en sonda"
+
+#: includes/class-aipc-settings.php:85
+msgid "Below the product summary (before tabs)"
+msgstr "Ürün özetinin altında (sekmelerden önce)"
+
+#: includes/class-aipc-settings.php:86
+msgid "As a product tab"
+msgstr "Ürün sekmesi olarak"
+
+#: includes/class-aipc-settings.php:87
+msgid "Manual only (shortcode / page builder)"
+msgstr "Yalnızca elle (kısa kod / sayfa oluşturucu)"
+
+#. translators: %s: provider name
+#: includes/class-aipc-settings.php:140
+#, php-format
+msgid "The URL for %s must start with https:// and contain {prompt}. The default URL was restored."
+msgstr "%s için URL https:// ile başlamalı ve {prompt} içermelidir. Varsayılan URL geri yüklendi."
+
+#: assets/js/admin.js:34
+msgid "Replace the current text with the template?"
+msgstr "Mevcut metin şablonla değiştirilsin mi?"
+
+#: assets/js/admin.js:48
+msgid "Building preview…"
+msgstr "Önizleme oluşturuluyor…"
+
+#: assets/js/admin.js:59
+#: assets/js/admin.js:91
+msgid "Could not build the preview."
+msgstr "Önizleme oluşturulamadı."
+
+#. translators: 1: product ID, 2: product name, 3: encoded URL length, 4: maximum length
+#: assets/js/admin.js:65
+#, js-format
+msgid "#%1$d – %2$s · Encoded URL length: %3$d / %4$d"
+msgstr "#%1$d – %2$s · Kodlanmış URL uzunluğu: %3$d / %4$d"
+
+#: assets/js/admin.js:72
+msgid "The prompt is too long and will be shortened."
+msgstr "İstem çok uzun, kısaltılacak."
+
+#. translators: %s: AI provider name
+#: assets/js/admin.js:84
+#, js-format
+msgid "Open the prompt in %s (new tab)"
+msgstr "İstemi %s ile aç (yeni sekme)"

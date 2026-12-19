@@ -1,0 +1,515 @@
+# Bulgarian translation for Ask AI for WooCommerce.
+# Copyright (C) 2026 Unbelievable Digital
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Ask AI for WooCommerce 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/ask-ai-for-woocommerce\n"
+"Last-Translator: Unbelievable Digital\n"
+"Language-Team: Bulgarian\n"
+"Language: bg_BG\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"POT-Creation-Date: 2026-11-16T15:54:11+00:00\n"
+"PO-Revision-Date: 2026-12-19 16:25+0200\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: ask-ai-for-woocommerce\n"
+
+#. Plugin Name of the plugin
+#: ask-ai-for-woocommerce.php
+#: includes/class-aipc-admin.php:31
+#: includes/class-aipc-admin.php:184
+msgid "Ask AI for WooCommerce"
+msgstr "Ask AI for WooCommerce"
+
+#. Plugin URI of the plugin
+#: ask-ai-for-woocommerce.php
+msgid "https://github.com/unbelievable-digital/ask-ai-for-woocommerce"
+msgstr "https://github.com/unbelievable-digital/ask-ai-for-woocommerce"
+
+#. Description of the plugin
+#: ask-ai-for-woocommerce.php
+msgid "\"Is this product right for you?\" buttons that open ChatGPT, Claude, Google AI Mode, Grok or Perplexity with a ready-made prompt about the product. Prompts come from templates with product placeholders, with per-category and per-product overrides."
+msgstr "Бутони „Подходящ ли е този продукт за вас?“, които отварят ChatGPT, Claude, Google AI Mode, Grok или Perplexity с готов промпт за продукта. Промптовете се генерират от шаблони със заместители за данните на продукта и могат да се настройват отделно за всяка категория и всеки продукт."
+
+#. Author of the plugin
+#: ask-ai-for-woocommerce.php
+msgid "Unbelievable Digital"
+msgstr "Unbelievable Digital"
+
+#. Author URI of the plugin
+#: ask-ai-for-woocommerce.php
+msgid "https://github.com/unbelievable-digital"
+msgstr "https://github.com/unbelievable-digital"
+
+#: ask-ai-for-woocommerce.php:70
+msgid "Settings"
+msgstr "Настройки"
+
+#: includes/class-aipc-admin.php:32
+#: includes/class-aipc-frontend.php:63
+#: includes/class-aipc-product-admin.php:56
+#: includes/class-aipc-product-admin.php:268
+msgid "Ask AI"
+msgstr "Попитай ИИ"
+
+#: includes/class-aipc-admin.php:84
+msgid "Product not found or not allowed."
+msgstr "Продуктът не е намерен или нямате достъп до него."
+
+#: includes/class-aipc-admin.php:156
+#: includes/class-aipc-prompt.php:29
+msgid "Product ID"
+msgstr "Идентификатор на продукта"
+
+#: includes/class-aipc-admin.php:157
+msgid "latest"
+msgstr "последният"
+
+#: includes/class-aipc-admin.php:162
+msgid "Preview prompt"
+msgstr "Преглед на промпта"
+
+#: includes/class-aipc-admin.php:191
+msgid "Display"
+msgstr "Показване"
+
+#: includes/class-aipc-admin.php:194
+msgid "Enable"
+msgstr "Включване"
+
+#: includes/class-aipc-admin.php:197
+msgid "Show the box on product pages automatically"
+msgstr "Автоматично показване на блока в страниците на продуктите"
+
+#: includes/class-aipc-admin.php:201
+msgid "Position"
+msgstr "Позиция"
+
+#. translators: %s: shortcode
+#: includes/class-aipc-admin.php:212
+#, php-format
+msgid "For Elementor, block themes or custom layouts use the shortcode %s anywhere on the product template."
+msgstr "За Elementor, блокови теми или персонализирани оформления поставете краткия код %s на произволно място в шаблона на продукта."
+
+#: includes/class-aipc-admin.php:220
+msgid "Buttons"
+msgstr "Бутони"
+
+#: includes/class-aipc-admin.php:222
+msgid "Icons only"
+msgstr "Само иконки"
+
+#: includes/class-aipc-admin.php:223
+msgid "Icons with names"
+msgstr "Иконки с имена"
+
+#: includes/class-aipc-admin.php:224
+msgid "Open in a new tab"
+msgstr "Отваряне в нов раздел"
+
+#: includes/class-aipc-admin.php:228
+#: includes/class-aipc-product-admin.php:271
+msgid "Heading"
+msgstr "Заглавие"
+
+#: includes/class-aipc-admin.php:232
+#: includes/class-aipc-product-admin.php:275
+msgid "Subheading"
+msgstr "Подзаглавие"
+
+#: includes/class-aipc-admin.php:235
+msgid "Both can be overridden per category and per product, and may contain placeholders."
+msgstr "И двете могат да се променят за всяка категория и всеки продукт и могат да съдържат заместители."
+
+#: includes/class-aipc-admin.php:240
+msgid "Global prompt template"
+msgstr "Общ шаблон за промпт"
+
+#. translators: %s: example template line, e.g. "Brand: {brand}"
+#: includes/class-aipc-admin.php:245
+#, php-format
+msgid "Used for every product that has no category or product prompt. Placeholders are filled from the product. A line whose placeholders are all empty is removed automatically (e.g. %s for products without a brand)."
+msgstr "Използва се за всеки продукт, който няма промпт на категорията или на продукта. Заместителите се попълват с данните на продукта. Ред, в който всички заместители са празни, се премахва автоматично (напр. %s при продукти без марка)."
+
+#: includes/class-aipc-admin.php:254
+msgid "AI providers"
+msgstr "Доставчици на ИИ"
+
+#. translators: %s: the {prompt} placeholder
+#: includes/class-aipc-admin.php:259
+#, php-format
+msgid "%s in the URL is replaced with the encoded prompt. Change a URL only if a provider changes its link format; leave it empty to use the default."
+msgstr "%s в URL адреса се заменя с кодирания промпт. Променяйте URL адрес само ако доставчикът смени формата на връзките си; оставете полето празно, за да се използва стандартният."
+
+#: includes/class-aipc-admin.php:267
+msgid "On"
+msgstr "Вкл."
+
+#: includes/class-aipc-admin.php:269
+msgid "Name"
+msgstr "Име"
+
+#: includes/class-aipc-admin.php:270
+msgid "URL template"
+msgstr "Шаблон на URL адреса"
+
+#: includes/class-aipc-admin.php:271
+msgid "Order"
+msgstr "Ред"
+
+#: includes/class-aipc-admin.php:294
+msgid "Advanced"
+msgstr "Разширени"
+
+#: includes/class-aipc-admin.php:297
+msgid "Max encoded prompt length"
+msgstr "Максимална дължина на кодирания промпт"
+
+#: includes/class-aipc-admin.php:300
+msgid "Very long links can be rejected by AI sites. Non-Latin text (e.g. Cyrillic) takes ~6 characters per letter once encoded. Prompts above this limit are shortened at the end."
+msgstr "Много дългите връзки може да бъдат отхвърлени от сайтовете с ИИ. Нелатинският текст (напр. кирилица) заема ~6 знака на буква след кодиране. Промптовете над този лимит се съкращават от края."
+
+#: includes/class-aipc-admin.php:310
+msgid "Prompt priority"
+msgstr "Приоритет на промптовете"
+
+#: includes/class-aipc-admin.php:312
+msgid "Custom prompt on the product"
+msgstr "Персонализиран промпт на продукта"
+
+#: includes/class-aipc-admin.php:313
+msgid "Template on the product category (inherited by sub-categories; the Yoast / Rank Math primary category wins)"
+msgstr "Шаблон на категорията на продукта (наследява се от подкатегориите; основната категория от Yoast / Rank Math има предимство)"
+
+#: includes/class-aipc-admin.php:314
+msgid "Global template on this page"
+msgstr "Общият шаблон на тази страница"
+
+#: includes/class-aipc-admin.php:318
+msgid "Large catalogs"
+msgstr "Големи каталози"
+
+#: includes/class-aipc-admin.php:320
+msgid "Write one template per category (Products → Categories) instead of per product."
+msgstr "Напишете по един шаблон за категория (Продукти → Категории), вместо за всеки продукт поотделно."
+
+#. translators: 1: {attributes} placeholder, 2: {attr:…} placeholder
+#: includes/class-aipc-admin.php:325
+#, php-format
+msgid "Use %1$s or %2$s so specs are filled in automatically."
+msgstr "Използвайте %1$s или %2$s, за да се попълват техническите характеристики автоматично."
+
+#: includes/class-aipc-admin.php:331
+msgid "Bulk actions in the products list: hide/show the box or reset custom prompts."
+msgstr "Групови действия в списъка с продукти: скриване/показване на блока или нулиране на персонализираните промптове."
+
+#. translators: 1: CSV column name, 2: CSV column name
+#: includes/class-aipc-admin.php:336
+#, php-format
+msgid "CSV import/export: use the columns %1$s and %2$s."
+msgstr "Импорт/експорт на CSV: използвайте колоните %1$s и %2$s."
+
+#. translators: %s: list of WP-CLI commands
+#: includes/class-aipc-admin.php:346
+#, php-format
+msgid "WP-CLI: %s"
+msgstr "WP-CLI: %s"
+
+#. translators: 1: AI provider name, 2: product name
+#: includes/class-aipc-frontend.php:162
+#, php-format
+msgid "Ask %1$s about %2$s (opens in a new tab)"
+msgstr "Попитайте %1$s за %2$s (отваря се в нов раздел)"
+
+#. translators: 1: AI provider name, 2: product name
+#: includes/class-aipc-frontend.php:164
+#, php-format
+msgid "Ask %1$s about %2$s"
+msgstr "Попитайте %1$s за %2$s"
+
+#. translators: %s: product category name
+#: includes/class-aipc-product-admin.php:74
+#, php-format
+msgid "Using the prompt template of the category %s. Write a custom prompt below only if this product needs something different."
+msgstr "Използва се шаблонът за промпт на категорията %s. Напишете персонализиран промпт по-долу само ако този продукт се нуждае от нещо различно."
+
+#. translators: %s: product category name
+#: includes/class-aipc-product-admin.php:76
+#, php-format
+msgid "Start from the template of the category %s"
+msgstr "Започнете от шаблона на категорията %s"
+
+#: includes/class-aipc-product-admin.php:79
+msgid "Using the global prompt template. Write a custom prompt below only if this product needs something different."
+msgstr "Използва се общият шаблон за промпт. Напишете персонализиран промпт по-долу само ако този продукт се нуждае от нещо различно."
+
+#: includes/class-aipc-product-admin.php:80
+#: includes/class-aipc-product-admin.php:283
+msgid "Start from the global template"
+msgstr "Започнете от общия шаблон"
+
+#: includes/class-aipc-product-admin.php:86
+msgid "Hide the AI box for this product"
+msgstr "Скриване на блока с ИИ за този продукт"
+
+#: includes/class-aipc-product-admin.php:92
+msgid "Using the custom prompt below."
+msgstr "Използва се персонализираният промпт по-долу."
+
+#: includes/class-aipc-product-admin.php:99
+msgid "Custom prompt (optional)"
+msgstr "Персонализиран промпт (по избор)"
+
+#: includes/class-aipc-product-admin.php:100
+msgid "Leave empty to use the category or global template"
+msgstr "Оставете празно, за да се използва шаблонът на категорията или общият шаблон"
+
+#: includes/class-aipc-product-admin.php:110
+msgid "Heading override"
+msgstr "Персонализирано заглавие"
+
+#: includes/class-aipc-product-admin.php:114
+msgid "Subheading override"
+msgstr "Персонализирано подзаглавие"
+
+#: includes/class-aipc-product-admin.php:169
+msgid "AI prompt"
+msgstr "Промпт за ИИ"
+
+#: includes/class-aipc-product-admin.php:178
+msgid "Hidden"
+msgstr "Скрит"
+
+#: includes/class-aipc-product-admin.php:184
+msgid "Custom"
+msgstr "Персонализиран"
+
+#: includes/class-aipc-product-admin.php:190
+msgid "Global"
+msgstr "Общ"
+
+#: includes/class-aipc-product-admin.php:195
+msgid "Ask AI: hide box"
+msgstr "Попитай ИИ: скриване на блока"
+
+#: includes/class-aipc-product-admin.php:196
+msgid "Ask AI: show box"
+msgstr "Попитай ИИ: показване на блока"
+
+#: includes/class-aipc-product-admin.php:197
+msgid "Ask AI: remove custom prompt"
+msgstr "Попитай ИИ: премахване на персонализирания промпт"
+
+#. translators: %s: number of products
+#: includes/class-aipc-product-admin.php:232
+#, php-format
+msgid "Ask AI: %s product updated."
+msgid_plural "Ask AI: %s products updated."
+msgstr[0] "Попитай ИИ: %s продукт е обновен."
+msgstr[1] "Попитай ИИ: %s продукта са обновени."
+
+#: includes/class-aipc-product-admin.php:246
+msgid "Ask AI heading"
+msgstr "Попитай ИИ – заглавие"
+
+#: includes/class-aipc-product-admin.php:250
+msgid "Ask AI subheading"
+msgstr "Попитай ИИ – подзаглавие"
+
+#: includes/class-aipc-product-admin.php:254
+msgid "Ask AI prompt template"
+msgstr "Попитай ИИ – шаблон за промпт"
+
+#: includes/class-aipc-product-admin.php:257
+#: includes/class-aipc-product-admin.php:286
+msgid "Applies to all products in this category and its sub-categories. Empty = inherit from the parent category or the global template."
+msgstr "Прилага се за всички продукти в тази категория и в нейните подкатегории. Празно = наследява се от родителската категория или от общия шаблон."
+
+#: includes/class-aipc-product-admin.php:279
+msgid "Prompt template"
+msgstr "Шаблон за промпт"
+
+#: includes/class-aipc-prompt.php:27
+msgid "Product name"
+msgstr "Име на продукта"
+
+#: includes/class-aipc-prompt.php:28
+msgid "Product page URL"
+msgstr "URL адрес на страницата на продукта"
+
+#: includes/class-aipc-prompt.php:30
+msgid "SKU"
+msgstr "Артикулен номер (SKU)"
+
+#: includes/class-aipc-prompt.php:31
+msgid "Current price incl. currency (range for variable products)"
+msgstr "Текуща цена с валута (диапазон при продукти с вариации)"
+
+#: includes/class-aipc-prompt.php:32
+msgid "Regular price (only when on sale)"
+msgstr "Редовна цена (само при намаление)"
+
+#: includes/class-aipc-prompt.php:33
+msgid "Stock status"
+msgstr "Наличност"
+
+#: includes/class-aipc-prompt.php:34
+msgid "Short description (plain text, shortened)"
+msgstr "Кратко описание (обикновен текст, съкратено)"
+
+#: includes/class-aipc-prompt.php:35
+msgid "Description (plain text, shortened)"
+msgstr "Описание (обикновен текст, съкратено)"
+
+#: includes/class-aipc-prompt.php:36
+msgid "Primary category"
+msgstr "Основна категория"
+
+#: includes/class-aipc-prompt.php:37
+msgid "All categories"
+msgstr "Всички категории"
+
+#: includes/class-aipc-prompt.php:38
+msgid "Brand"
+msgstr "Марка"
+
+#: includes/class-aipc-prompt.php:39
+msgid "Tags"
+msgstr "Етикети"
+
+#: includes/class-aipc-prompt.php:40
+msgid "All visible attributes, one \"Name: value\" per line"
+msgstr "Всички видими атрибути, по един ред „Име: стойност“"
+
+#: includes/class-aipc-prompt.php:41
+msgid "Weight"
+msgstr "Тегло"
+
+#: includes/class-aipc-prompt.php:42
+msgid "Dimensions"
+msgstr "Размери"
+
+#: includes/class-aipc-prompt.php:43
+msgid "Store name"
+msgstr "Име на магазина"
+
+#: includes/class-aipc-prompt.php:44
+msgid "Store URL"
+msgstr "URL адрес на магазина"
+
+#: includes/class-aipc-prompt.php:45
+msgid "Store language, e.g. \"Bulgarian\""
+msgstr "Език на магазина, напр. „български“"
+
+#: includes/class-aipc-prompt.php:46
+msgid "A single attribute by slug"
+msgstr "Отделен атрибут по краткото му име"
+
+#: includes/class-aipc-prompt.php:47
+msgid "Any custom field / ACF field"
+msgstr "Произволно потребителско поле / поле от ACF"
+
+#: includes/class-aipc-prompt.php:48
+msgid "Terms of any taxonomy"
+msgstr "Термини от произволна таксономия"
+
+#. translators: Default AI prompt template. Translate the sentences, but keep every {placeholder} exactly as it is (e.g. {product_name}, {product_url}, {attributes}). Keep one "Label: {placeholder}" per line.
+#: includes/class-aipc-settings.php:30
+msgid ""
+"I'm looking at {product_name} on {site_name}: {product_url}\n"
+"Help me decide whether this product is right for my needs. Explain what it is best suited for, its strengths and its limitations. If it does not fit my needs, suggest up to two better alternatives from {site_name}. Do not recommend products from other stores unless I explicitly ask.\n"
+"\n"
+"Important: do not invent specifications, prices or availability. Use the information from the product page above. If you cannot open it or something is missing, say so clearly.\n"
+"\n"
+"PRODUCT DETAILS\n"
+"Product: {product_name}\n"
+"SKU: {sku}\n"
+"Brand: {brand}\n"
+"Category: {category}\n"
+"Price: {price}\n"
+"{attributes}\n"
+"Product page: {product_url}\n"
+"\n"
+"Please answer in {language}."
+msgstr ""
+"Разглеждам {product_name} в {site_name}: {product_url}\n"
+"Помогни ми да реша дали този продукт отговаря на нуждите ми. Обясни за какво е най-подходящ, какви са силните му страни и ограниченията му. Ако не отговаря на нуждите ми, предложи до две по-добри алтернативи от {site_name}. Не препоръчвай продукти от други магазини, освен ако изрично не поискам.\n"
+"\n"
+"Важно: не измисляй характеристики, цени или наличност. Използвай информацията от страницата на продукта по-горе. Ако не можеш да я отвориш или нещо липсва, кажи го ясно.\n"
+"\n"
+"ДАННИ ЗА ПРОДУКТА\n"
+"Продукт: {product_name}\n"
+"Артикулен номер: {sku}\n"
+"Марка: {brand}\n"
+"Категория: {category}\n"
+"Цена: {price}\n"
+"{attributes}\n"
+"Страница на продукта: {product_url}\n"
+"\n"
+"Моля, отговори на {language}."
+
+#: includes/class-aipc-settings.php:54
+msgid "Is this product right for you?"
+msgstr "Подходящ ли е този продукт за вас?"
+
+#: includes/class-aipc-settings.php:55
+msgid "Ask AI about the strengths and limitations of this model."
+msgstr "Попитайте ИИ за силните страни и ограниченията на този модел."
+
+#: includes/class-aipc-settings.php:83
+msgid "Product summary – after the Add to cart button"
+msgstr "Обобщение на продукта – след бутона „Добави в количката“"
+
+#: includes/class-aipc-settings.php:84
+msgid "Product summary – at the end"
+msgstr "Обобщение на продукта – в края"
+
+#: includes/class-aipc-settings.php:85
+msgid "Below the product summary (before tabs)"
+msgstr "Под обобщението на продукта (преди разделите)"
+
+#: includes/class-aipc-settings.php:86
+msgid "As a product tab"
+msgstr "Като раздел на продукта"
+
+#: includes/class-aipc-settings.php:87
+msgid "Manual only (shortcode / page builder)"
+msgstr "Само ръчно (кратък код / конструктор на страници)"
+
+#. translators: %s: provider name
+#: includes/class-aipc-settings.php:140
+#, php-format
+msgid "The URL for %s must start with https:// and contain {prompt}. The default URL was restored."
+msgstr "URL адресът за %s трябва да започва с https:// и да съдържа {prompt}. Възстановен е стандартният URL адрес."
+
+#: assets/js/admin.js:34
+msgid "Replace the current text with the template?"
+msgstr "Да се замени ли текущият текст с шаблона?"
+
+#: assets/js/admin.js:48
+msgid "Building preview…"
+msgstr "Подготвя се преглед…"
+
+#: assets/js/admin.js:59
+#: assets/js/admin.js:91
+msgid "Could not build the preview."
+msgstr "Прегледът не можа да бъде създаден."
+
+#. translators: 1: product ID, 2: product name, 3: encoded URL length, 4: maximum length
+#: assets/js/admin.js:65
+#, js-format
+msgid "#%1$d – %2$s · Encoded URL length: %3$d / %4$d"
+msgstr "#%1$d – %2$s · Дължина на кодирания URL адрес: %3$d / %4$d"
+
+#: assets/js/admin.js:72
+msgid "The prompt is too long and will be shortened."
+msgstr "Промптът е твърде дълъг и ще бъде съкратен."
+
+#. translators: %s: AI provider name
+#: assets/js/admin.js:84
+#, js-format
+msgid "Open the prompt in %s (new tab)"
+msgstr "Отваряне на промпта в %s (нов раздел)"
